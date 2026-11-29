@@ -11,7 +11,7 @@
 ![GitHub Actions](https://img.shields.io/badge/Scheduled-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-pytest-0A9EDC?logo=pytest&logoColor=white)
 
-[**📊 Live dashboard**](#live-dashboard) · [**📄 Today's report**](reports/latest_report.md) · [**🧱 Architecture**](#architecture) · [**🔎 Findings**](#key-findings)
+[**📊 Live dashboard**](#live-dashboard) · [**📄 Today's report**](reports/latest_report.md) · [**🧱 Architecture**](#architecture) · [**🔎 Findings**](#key-findings) · [**📓 Notebook**](notebooks/pipeline_walkthrough.ipynb) · [**📈 Power BI**](#power-bi-report)
 
 </div>
 
@@ -78,6 +78,17 @@ flowchart LR
 
 > **Deploy it free:** [share.streamlit.io](https://share.streamlit.io) → *New app* → this repo → main file `app/streamlit_app.py`. Then put the app link here.
 
+## Analysis notebook
+
+[`notebooks/pipeline_walkthrough.ipynb`](notebooks/pipeline_walkthrough.ipynb) follows one day of raw data through the quality checks, loads the whole history into DuckDB with the same SQL the pipeline uses, and answers the business questions with charts: growth by city, what makes a delivery late (distance × rain × peak hour), how ratings drop after the 40-minute promise, and which kitchens cause cancellations. It renders directly on GitHub.
+
+## Power BI report
+
+The marts in `data/marts/` feed a 4-page Power BI report (Executive overview, Cities and demand, Delivery SLA, Restaurant scorecard). It loads the CSVs straight from this repo, so a refresh picks up the bot's daily run.
+
+- Build steps: [`docs/POWER_BI_GUIDE.md`](docs/POWER_BI_GUIDE.md)
+- DAX measures (re-weighted rates, time intelligence, Date table): [`powerbi/measures.dax`](powerbi/measures.dax)
+
 ## Data quality
 
 Each run checks every raw row. Failures go to `data/quarantine/` with the rule they broke:
@@ -133,13 +144,15 @@ food-delivery-analytics-pipeline/
 │   └── config.py
 ├── sql/                 # stg_orders + 6 marts
 ├── app/streamlit_app.py # dashboard
+├── notebooks/           # walkthrough + analysis (Jupyter)
+├── powerbi/             # DAX measures for the Power BI report
 ├── tests/               # pytest
 ├── data/
 │   ├── raw/             # one CSV per day (grows daily)
 │   ├── reference/       # restaurants, delivery partners
 │   └── marts/           # analysis tables (refreshed daily)
 ├── reports/             # latest_report.md, latest_trend.png, run_log.json
-└── docs/                # learning guide, interview Q&A
+└── docs/                # learning guide, interview Q&A, Power BI guide
 ```
 
 ## About the data

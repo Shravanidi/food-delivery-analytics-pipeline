@@ -1,0 +1,61 @@
+// DAX measures for the Food Delivery Power BI report.
+// Data: the CSV files in data/marts/ (refreshed every day by the pipeline).
+// Put measures in a "_Measures" table (Home -> Enter data).
+
+// ---------- mart_daily_kpis ----------
+Orders            = SUM ( mart_daily_kpis[orders] )
+Delivered Orders  = SUM ( mart_daily_kpis[delivered_orders] )
+GMV (INR)         = SUM ( mart_daily_kpis[gmv_inr] )
+GMV (INR lakh)    = [GMV (INR)] / 100000
+Avg Order Value   = DIVIDE ( [GMV (INR)], [Delivered Orders] )
+
+// The mart stores daily percentages; re-weight them by orders so totals over
+// many days are correct (an average of percentages would be wrong).
+Cancel Rate =
+DIVIDE ( SUMX ( mart_daily_kpis, mart_daily_kpis[cancel_rate_pct] * mart_daily_kpis[orders] ), [Orders] ) / 100
+
+Late Rate =
+DIVIDE ( SUMX ( mart_daily_kpis, mart_daily_kpis[late_pct] * mart_daily_kpis[delivered_orders] ), [Delivered Orders] ) / 100
+
+Avg Rating =
+DIVIDE ( SUMX ( mart_daily_kpis, mart_daily_kpis[avg_rating] * mart_daily_kpis[delivered_orders] ), [Delivered Orders] )
+
+Rain Days = CALCULATE ( COUNTROWS ( mart_daily_kpis ), mart_daily_kpis[rain_day] = TRUE () )
+
+// Time intelligence (needs the Date table below, marked as a date table)
+Orders Last 7 Days =
+CALCULATE ( [Orders], DATESINPERIOD ( 'Date'[Date], MAX ( 'Date'[Date] ), -7, DAY ) )
+
+Orders Prev Month =
+CALCULATE ( [Orders], DATEADD ( 'Date'[Date], -1, MONTH ) )
+
+Orders MoM % = DIVIDE ( [Orders] - [Orders Prev Month], [Orders Prev Month] )
+
+Orders YoY % =
+VAR prev = CALCULATE ( [Orders], SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+RETURN DIVIDE ( [Orders] - prev, prev )
+
+Orders 7-day Avg =
+AVERAGEX ( DATESINPERIOD ( 'Date'[Date], MAX ( 'Date'[Date] ), -7, DAY ), CALCULATE ( [Orders] ) )
+
+// ---------- mart_restaurant_scorecard ----------
+Restaurants Needing Review =
+CALCULATE ( COUNTROWS ( mart_restaurant_scorecard ), mart_restaurant_scorecard[health] = "Needs review" )
+
+// ---------- mart_sla_by_condition ----------
+SLA Late Rate =
+DIVIDE (
+    SUMX ( mart_sla_by_condition, mart_sla_by_condition[late_pct] * mart_sla_by_condition[delivered_orders] ),
+    SUM ( mart_sla_by_condition[delivered_orders] )
+) / 100
+
+// ---------- Date table (Modeling -> New table) ----------
+// Date =
+// ADDCOLUMNS (
+//     CALENDAR ( MIN ( mart_daily_kpis[order_date] ), MAX ( mart_daily_kpis[order_date] ) ),
+//     "Year", YEAR ( [Date] ),
+//     "Month", FORMAT ( [Date], "MMM yyyy" ),
+//     "MonthNo", YEAR ( [Date] ) * 100 + MONTH ( [Date] ),
+//     "Weekday", FORMAT ( [Date], "ddd" ),
+//     "Is Weekend", WEEKDAY ( [Date], 2 ) >= 6
+// )
