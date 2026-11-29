@@ -1,0 +1,101 @@
+restaurant_id,restaurant_name,city,zone,cuisine,avg_price,kitchen_speed,onboarded_on
+R001,Punjabi Corner,Pune,Hadapsar,Chinese,180,normal,2024-01-20
+R002,Dosa Bowl,Pune,Viman Nagar,Chinese,180,fast,2023-05-02
+R003,Royal Kitchen,Pune,Viman Nagar,Burgers,180,slow,2023-01-29
+R004,Dosa Express,Pune,Baner,Chinese,180,normal,2024-10-16
+R005,Desi Junction,Pune,Hadapsar,Biryani,180,slow,2023-04-24
+R006,Slice Kitchen,Pune,Baner,Chinese,350,fast,2023-04-29
+R007,Hyderabadi Junction,Pune,Kothrud,Burgers,350,normal,2023-10-12
+R008,Mumbai Corner,Pune,Hinjewadi,South Indian,350,normal,2024-06-28
+R009,Desi Bowl,Pune,Kothrud,Burgers,500,slow,2024-03-17
+R010,Mumbai House,Pune,Hinjewadi,Chinese,500,slow,2023-09-08
+R011,Hyderabadi Cafe,Pune,Hadapsar,Biryani,260,normal,2023-10-14
+R012,Green Junction,Pune,Kothrud,Street Food,350,normal,2024-11-13
+R013,Hyderabadi Point,Pune,Hadapsar,Burgers,420,normal,2023-01-01
+R014,Coastal Cafe,Pune,Hadapsar,Biryani,350,slow,2024-08-07
+R015,Royal Junction,Pune,Hadapsar,North Indian,220,normal,2024-08-25
+R016,Mumbai Bowl,Pune,Kothrud,North Indian,220,normal,2023-07-29
+R017,Desi Hub,Pune,Baner,North Indian,260,slow,2023-01-12
+R018,Urban Express,Pune,Baner,North Indian,220,normal,2023-11-19
+R019,Curry Junction,Pune,Hinjewadi,Biryani,220,normal,2023-08-23
+R020,Desi Corner,Pune,Kothrud,Chinese,350,normal,2023-09-04
+R021,Chaat Hub,Pune,Hadapsar,Pizza,220,fast,2023-12-28
+R022,Udupi Junction,Pune,Hinjewadi,Pizza,350,normal,2023-11-30
+R023,Dosa Corner,Pune,Hinjewadi,Biryani,420,slow,2024-04-09
+R024,Coastal Hub,Pune,Viman Nagar,Chinese,260,normal,2023-05-01
+R025,Bun Hub,Pune,Baner,Burgers,260,fast,2023-12-09
+R026,Curry Dhaba,Mumbai,Bandra,Biryani,420,slow,2024-10-03
+R027,Wok Point,Mumbai,Powai,North Indian,500,slow,2023-03-03
+R028,Spice Hub,Mumbai,Andheri,Desserts,500,slow,2024-09-01
+R029,Green Express,Mumbai,Powai,Street Food,350,normal,2023-07-17
+R030,Royal Cafe,Mumbai,Dadar,Chinese,300,normal,2024-07-29
+R031,Chaat Express,Mumbai,Powai,Biryani,300,fast,2024-01-02
+R032,Hyderabadi Hub,Mumbai,Thane,North Indian,350,normal,2024-10-06
+R033,Royal Bowl,Mumbai,Powai,North Indian,300,fast,2023-04-01
+R034,Green Kitchen,Mumbai,Andheri,Desserts,350,normal,2024-05-18
+R035,Dosa Point,Mumbai,Andheri,Chinese,260,normal,2024-06-15
+R036,Curry Cafe,Mumbai,Thane,North Indian,260,fast,2023-12-19
+R037,Biryani Dhaba,Mumbai,Andheri,Biryani,420,slow,2023-11-21
+R038,Sweet House,Mumbai,Andheri,Biryani,420,fast,2023-11-08
+R039,Urban House,Mumbai,Bandra,Biryani,500,normal,2024-07-13
+R040,Masala Corner,Mumbai,Bandra,Biryani,220,slow,2023-08-29
+R041,Punjabi Dhaba,Mumbai,Thane,Biryani,220,normal,2023-08-31
+R042,Biryani Bowl,Mumbai,Powai,Chinese,220,fast,2023-10-12
+R043,Bun House,Mumbai,Thane,Burgers,500,slow,2024-07-21
+R044,Slice Express,Mumbai,Andheri,North Indian,350,fast,2023-11-26
+R045,Green Bowl,Mumbai,Andheri,Desserts,180,normal,2023-05-20
+R046,Masala Corner,Mumbai,Powai,North Indian,260,fast,2023-05-10
+R047,Curry House,Mumbai,Bandra,Street Food,220,normal,2024-05-11
+R048,Coastal Hub,Mumbai,Bandra,Burgers,180,slow,2023-02-22
+R049,Hyderabadi Corner,Mumbai,Andheri,North Indian,180,normal,2023-07-28
+R050,Curry Junction,Mumbai,Dadar,Chinese,420,normal,2024-05-23
+R051,Chaat Cafe,Bengaluru,Indiranagar,Biryani,350,normal,2023-11-08
+R052,Green Junction,Bengaluru,Indiranagar,South Indian,350,normal,2024-01-12
+R053,Wok Corner,Bengaluru,Koramangala,South Indian,420,normal,2023-02-18
+R054,Green Corner,Bengaluru,Jayanagar,Burgers,420,slow,2023-07-29
+R055,Urban Dhaba,Bengaluru,Jayanagar,South Indian,420,fast,2024-02-10
+R056,Chaat Dhaba,Bengaluru,Indiranagar,Burgers,500,fast,2023-12-25
+R057,Biryani Hub,Bengaluru,Whitefield,North Indian,180,slow,2023-01-20
+R058,Sweet Kitchen,Bengaluru,Whitefield,Chinese,420,normal,2023-11-21
+R059,Spice Dhaba,Bengaluru,Jayanagar,North Indian,180,slow,2023-08-05
+R060,Chaat Corner,Bengaluru,Jayanagar,Chinese,420,slow,2023-12-29
+R061,Chaat Cafe,Bengaluru,Whitefield,Desserts,220,slow,2023-05-03
+R062,Desi Corner,Bengaluru,Jayanagar,North Indian,180,slow,2023-11-14
+R063,Biryani Corner,Bengaluru,Indiranagar,Desserts,260,normal,2024-06-09
+R064,Wok Bowl,Bengaluru,HSR Layout,South Indian,180,normal,2023-07-12
+R065,Slice Hub,Bengaluru,Koramangala,Street Food,300,fast,2023-05-13
+R066,Curry Kitchen,Bengaluru,Koramangala,Chinese,300,normal,2024-08-30
+R067,Udupi Corner,Bengaluru,Whitefield,South Indian,260,normal,2024-01-16
+R068,Coastal Cafe,Bengaluru,Jayanagar,Biryani,180,normal,2023-11-11
+R069,Desi Point,Bengaluru,Jayanagar,Biryani,420,normal,2023-06-13
+R070,Bun Express,Bengaluru,Indiranagar,Burgers,260,fast,2023-10-04
+R071,Tandoor Express,Bengaluru,Whitefield,Healthy,300,normal,2023-02-02
+R072,Sweet Point,Bengaluru,Whitefield,Biryani,260,normal,2023-04-23
+R073,Punjabi Cafe,Bengaluru,Jayanagar,Burgers,220,normal,2024-01-10
+R074,Curry Bowl,Bengaluru,Whitefield,South Indian,350,slow,2024-08-03
+R075,Green Bowl,Bengaluru,Jayanagar,Burgers,350,normal,2023-07-09
+R076,Desi Express,Hyderabad,Banjara Hills,Biryani,420,fast,2024-06-11
+R077,Urban Hub,Hyderabad,Madhapur,Biryani,420,fast,2024-02-06
+R078,Coastal Bowl,Hyderabad,Kukatpally,Pizza,350,normal,2024-05-20
+R079,Slice House,Hyderabad,Secunderabad,Healthy,260,normal,2024-06-18
+R080,Tandoor Dhaba,Hyderabad,Secunderabad,North Indian,180,fast,2023-08-24
+R081,Sweet Junction,Hyderabad,Kukatpally,North Indian,300,fast,2023-12-26
+R082,Desi Corner,Hyderabad,Kukatpally,Healthy,220,normal,2024-02-17
+R083,Slice Bowl,Hyderabad,Secunderabad,Biryani,300,fast,2024-02-11
+R084,Slice Junction,Hyderabad,Secunderabad,Pizza,300,normal,2023-09-29
+R085,Udupi Express,Hyderabad,Secunderabad,Chinese,350,normal,2024-01-26
+R086,Slice Bowl,Hyderabad,Kukatpally,Biryani,420,slow,2024-11-04
+R087,Wok House,Hyderabad,Kukatpally,North Indian,220,slow,2024-01-27
+R088,Wok House,Hyderabad,Secunderabad,South Indian,350,fast,2023-03-04
+R089,Tandoor Corner,Hyderabad,Secunderabad,Biryani,260,slow,2023-07-25
+R090,Chaat Dhaba,Hyderabad,Banjara Hills,South Indian,350,normal,2024-06-20
+R091,Biryani Cafe,Hyderabad,Banjara Hills,Street Food,300,slow,2024-11-22
+R092,Chaat Hub,Hyderabad,Banjara Hills,Chinese,220,normal,2023-07-04
+R093,Bun Dhaba,Hyderabad,Banjara Hills,South Indian,300,slow,2023-03-19
+R094,Dosa Dhaba,Hyderabad,Banjara Hills,Desserts,220,normal,2024-01-02
+R095,Dosa Express,Hyderabad,Kukatpally,Burgers,350,normal,2024-07-28
+R096,Curry Cafe,Hyderabad,Gachibowli,Desserts,180,fast,2024-09-03
+R097,Biryani House,Hyderabad,Secunderabad,Biryani,220,fast,2024-08-21
+R098,Desi Corner,Hyderabad,Kukatpally,North Indian,220,fast,2024-05-08
+R099,Punjabi Junction,Hyderabad,Banjara Hills,Biryani,180,normal,2024-01-06
+R100,Spice Express,Hyderabad,Gachibowli,Biryani,300,fast,2023-12-12

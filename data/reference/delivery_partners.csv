@@ -1,0 +1,241 @@
+partner_id,city,vehicle,joined_on
+DP0001,Mumbai,EV Scooter,2024-04-18
+DP0002,Bengaluru,EV Scooter,2024-08-23
+DP0003,Bengaluru,Bike,2023-10-04
+DP0004,Bengaluru,Bike,2024-07-12
+DP0005,Bengaluru,Scooter,2024-01-15
+DP0006,Pune,Bike,2023-11-25
+DP0007,Hyderabad,Scooter,2024-05-15
+DP0008,Mumbai,EV Scooter,2025-01-10
+DP0009,Hyderabad,Bike,2024-12-04
+DP0010,Hyderabad,Bike,2024-10-20
+DP0011,Pune,Scooter,2024-12-17
+DP0012,Pune,Bike,2023-10-05
+DP0013,Bengaluru,Bike,2024-04-03
+DP0014,Bengaluru,Scooter,2024-04-15
+DP0015,Pune,Bike,2024-12-19
+DP0016,Mumbai,Bike,2024-05-24
+DP0017,Hyderabad,Bike,2024-10-10
+DP0018,Hyderabad,Scooter,2023-08-18
+DP0019,Pune,Bike,2023-08-29
+DP0020,Hyderabad,EV Scooter,2023-09-28
+DP0021,Mumbai,Bike,2024-06-08
+DP0022,Hyderabad,Bike,2023-06-01
+DP0023,Pune,Scooter,2024-11-29
+DP0024,Pune,Scooter,2023-07-11
+DP0025,Hyderabad,Bike,2025-01-02
+DP0026,Mumbai,Bike,2023-12-20
+DP0027,Hyderabad,Scooter,2024-10-11
+DP0028,Mumbai,Scooter,2023-09-26
+DP0029,Pune,Bike,2023-07-18
+DP0030,Bengaluru,Bike,2024-08-17
+DP0031,Mumbai,Scooter,2023-06-04
+DP0032,Hyderabad,Bike,2024-07-15
+DP0033,Pune,Bike,2024-12-25
+DP0034,Mumbai,Bike,2023-09-02
+DP0035,Hyderabad,Bike,2024-02-15
+DP0036,Pune,Bike,2024-01-19
+DP0037,Hyderabad,Bike,2024-07-20
+DP0038,Bengaluru,Bike,2024-12-22
+DP0039,Bengaluru,EV Scooter,2024-04-04
+DP0040,Pune,Bike,2024-01-26
+DP0041,Bengaluru,Bike,2023-11-13
+DP0042,Hyderabad,Scooter,2024-08-27
+DP0043,Bengaluru,Bike,2024-02-14
+DP0044,Mumbai,Scooter,2024-03-26
+DP0045,Hyderabad,Bike,2024-03-26
+DP0046,Pune,Bike,2023-09-14
+DP0047,Mumbai,EV Scooter,2024-01-17
+DP0048,Pune,Bike,2024-12-24
+DP0049,Bengaluru,Bike,2023-11-11
+DP0050,Hyderabad,Scooter,2023-10-26
+DP0051,Hyderabad,Bike,2023-10-31
+DP0052,Mumbai,Scooter,2024-03-20
+DP0053,Mumbai,Bike,2023-11-13
+DP0054,Pune,Bike,2024-01-03
+DP0055,Bengaluru,Bike,2024-07-09
+DP0056,Mumbai,Bike,2023-06-10
+DP0057,Pune,EV Scooter,2024-09-15
+DP0058,Pune,Bike,2024-02-21
+DP0059,Pune,Bike,2023-06-05
+DP0060,Mumbai,Bike,2024-09-19
+DP0061,Hyderabad,Bike,2024-11-08
+DP0062,Mumbai,EV Scooter,2024-01-02
+DP0063,Hyderabad,Bike,2024-01-29
+DP0064,Hyderabad,Bike,2023-11-14
+DP0065,Mumbai,Bike,2024-02-22
+DP0066,Hyderabad,Bike,2023-06-28
+DP0067,Bengaluru,Bike,2023-08-05
+DP0068,Bengaluru,EV Scooter,2024-07-30
+DP0069,Pune,Bike,2024-05-10
+DP0070,Pune,Bike,2024-06-24
+DP0071,Bengaluru,Bike,2023-11-05
+DP0072,Hyderabad,Bike,2024-06-08
+DP0073,Mumbai,Scooter,2023-10-10
+DP0074,Bengaluru,Bike,2024-03-31
+DP0075,Pune,Bike,2024-03-11
+DP0076,Mumbai,Bike,2023-09-18
+DP0077,Mumbai,Scooter,2025-01-04
+DP0078,Bengaluru,Bike,2024-06-08
+DP0079,Pune,Scooter,2023-12-09
+DP0080,Mumbai,Scooter,2025-01-11
+DP0081,Bengaluru,Bike,2024-04-16
+DP0082,Mumbai,Bike,2024-05-03
+DP0083,Pune,Bike,2023-06-16
+DP0084,Mumbai,Bike,2024-03-12
+DP0085,Pune,Scooter,2023-11-15
+DP0086,Pune,Scooter,2023-07-02
+DP0087,Mumbai,Bike,2024-04-27
+DP0088,Pune,EV Scooter,2024-03-27
+DP0089,Pune,Bike,2024-03-16
+DP0090,Hyderabad,Scooter,2024-05-07
+DP0091,Mumbai,EV Scooter,2023-06-21
+DP0092,Bengaluru,Scooter,2025-01-19
+DP0093,Mumbai,Bike,2023-07-20
+DP0094,Pune,Bike,2024-11-25
+DP0095,Mumbai,Bike,2023-12-16
+DP0096,Pune,Scooter,2024-11-03
+DP0097,Bengaluru,Bike,2024-10-16
+DP0098,Hyderabad,EV Scooter,2024-08-14
+DP0099,Bengaluru,Scooter,2025-01-08
+DP0100,Bengaluru,EV Scooter,2024-09-12
+DP0101,Pune,Bike,2023-12-20
+DP0102,Mumbai,Bike,2024-11-12
+DP0103,Mumbai,Bike,2024-11-17
+DP0104,Bengaluru,Bike,2023-07-28
+DP0105,Pune,EV Scooter,2024-11-11
+DP0106,Pune,Bike,2023-06-20
+DP0107,Bengaluru,EV Scooter,2023-12-14
+DP0108,Bengaluru,EV Scooter,2024-10-23
+DP0109,Bengaluru,Bike,2023-07-29
+DP0110,Pune,Scooter,2023-12-10
+DP0111,Hyderabad,Bike,2024-05-17
+DP0112,Mumbai,Scooter,2024-12-06
+DP0113,Bengaluru,EV Scooter,2023-08-28
+DP0114,Bengaluru,Bike,2024-12-16
+DP0115,Bengaluru,Bike,2023-08-15
+DP0116,Pune,Scooter,2025-01-18
+DP0117,Pune,Bike,2023-11-08
+DP0118,Bengaluru,Scooter,2023-10-31
+DP0119,Hyderabad,Bike,2023-06-05
+DP0120,Pune,Scooter,2023-10-13
+DP0121,Bengaluru,EV Scooter,2024-11-13
+DP0122,Bengaluru,EV Scooter,2024-03-31
+DP0123,Hyderabad,EV Scooter,2025-01-17
+DP0124,Hyderabad,Bike,2024-11-29
+DP0125,Bengaluru,Bike,2024-01-15
+DP0126,Mumbai,Bike,2024-09-04
+DP0127,Mumbai,Scooter,2024-06-13
+DP0128,Bengaluru,Scooter,2023-06-10
+DP0129,Hyderabad,Bike,2023-09-24
+DP0130,Bengaluru,Bike,2024-07-19
+DP0131,Mumbai,Bike,2023-09-19
+DP0132,Mumbai,Bike,2024-11-11
+DP0133,Bengaluru,Bike,2024-07-09
+DP0134,Bengaluru,Bike,2024-04-24
+DP0135,Mumbai,Bike,2024-12-06
+DP0136,Bengaluru,Scooter,2023-07-19
+DP0137,Bengaluru,Bike,2023-07-26
+DP0138,Bengaluru,Bike,2023-07-04
+DP0139,Pune,Bike,2024-06-25
+DP0140,Hyderabad,Bike,2023-07-09
+DP0141,Hyderabad,Bike,2023-08-16
+DP0142,Pune,EV Scooter,2024-10-01
+DP0143,Bengaluru,EV Scooter,2023-06-29
+DP0144,Pune,Bike,2024-11-14
+DP0145,Bengaluru,Scooter,2024-07-08
+DP0146,Hyderabad,EV Scooter,2024-01-24
+DP0147,Pune,Bike,2024-11-22
+DP0148,Hyderabad,Bike,2023-08-26
+DP0149,Hyderabad,Bike,2023-08-17
+DP0150,Hyderabad,Scooter,2024-02-10
+DP0151,Pune,Bike,2023-08-24
+DP0152,Pune,Bike,2023-08-27
+DP0153,Pune,Bike,2024-01-19
+DP0154,Mumbai,Bike,2024-03-13
+DP0155,Bengaluru,Bike,2024-04-21
+DP0156,Hyderabad,Bike,2024-06-03
+DP0157,Bengaluru,Scooter,2023-09-25
+DP0158,Mumbai,EV Scooter,2024-08-09
+DP0159,Pune,Bike,2024-06-26
+DP0160,Mumbai,Bike,2023-12-26
+DP0161,Bengaluru,EV Scooter,2024-10-18
+DP0162,Hyderabad,EV Scooter,2023-10-02
+DP0163,Bengaluru,Bike,2024-03-17
+DP0164,Hyderabad,Bike,2024-08-16
+DP0165,Hyderabad,Bike,2024-03-06
+DP0166,Bengaluru,Bike,2023-12-30
+DP0167,Mumbai,EV Scooter,2023-09-01
+DP0168,Bengaluru,Bike,2023-08-24
+DP0169,Mumbai,Bike,2023-06-11
+DP0170,Hyderabad,Bike,2024-01-31
+DP0171,Bengaluru,Bike,2023-07-03
+DP0172,Bengaluru,EV Scooter,2023-07-04
+DP0173,Hyderabad,EV Scooter,2024-10-09
+DP0174,Bengaluru,Scooter,2024-08-02
+DP0175,Bengaluru,Bike,2024-07-17
+DP0176,Hyderabad,Scooter,2023-06-16
+DP0177,Pune,EV Scooter,2023-11-12
+DP0178,Bengaluru,Bike,2023-12-01
+DP0179,Hyderabad,Scooter,2023-07-02
+DP0180,Mumbai,Bike,2024-06-17
+DP0181,Bengaluru,Scooter,2023-09-25
+DP0182,Mumbai,EV Scooter,2024-01-11
+DP0183,Mumbai,Scooter,2023-06-11
+DP0184,Hyderabad,EV Scooter,2024-07-10
+DP0185,Hyderabad,Scooter,2024-02-12
+DP0186,Bengaluru,Bike,2024-01-07
+DP0187,Pune,Bike,2024-08-16
+DP0188,Hyderabad,Scooter,2025-01-14
+DP0189,Hyderabad,Scooter,2023-08-29
+DP0190,Bengaluru,Bike,2023-09-06
+DP0191,Pune,Scooter,2024-10-13
+DP0192,Bengaluru,Scooter,2023-10-20
+DP0193,Bengaluru,Bike,2024-12-14
+DP0194,Bengaluru,Scooter,2024-09-05
+DP0195,Hyderabad,Bike,2023-08-24
+DP0196,Bengaluru,Bike,2024-08-24
+DP0197,Mumbai,Bike,2023-11-10
+DP0198,Mumbai,Scooter,2024-04-09
+DP0199,Hyderabad,Bike,2023-06-04
+DP0200,Hyderabad,Scooter,2024-08-04
+DP0201,Pune,EV Scooter,2024-07-26
+DP0202,Mumbai,Bike,2023-06-02
+DP0203,Bengaluru,Bike,2024-06-18
+DP0204,Bengaluru,Bike,2024-02-27
+DP0205,Hyderabad,Bike,2024-10-08
+DP0206,Bengaluru,Scooter,2024-08-05
+DP0207,Mumbai,Scooter,2024-04-03
+DP0208,Mumbai,Bike,2024-10-22
+DP0209,Pune,EV Scooter,2024-03-01
+DP0210,Mumbai,Bike,2024-03-30
+DP0211,Pune,Scooter,2024-11-14
+DP0212,Mumbai,Bike,2024-09-11
+DP0213,Bengaluru,Bike,2025-01-05
+DP0214,Hyderabad,Scooter,2023-12-01
+DP0215,Mumbai,Bike,2023-07-16
+DP0216,Hyderabad,Bike,2024-03-25
+DP0217,Hyderabad,Scooter,2023-08-08
+DP0218,Hyderabad,EV Scooter,2024-10-20
+DP0219,Mumbai,Scooter,2024-12-25
+DP0220,Bengaluru,Bike,2024-02-19
+DP0221,Mumbai,Bike,2024-10-12
+DP0222,Pune,Bike,2024-12-18
+DP0223,Hyderabad,Bike,2023-08-21
+DP0224,Bengaluru,Scooter,2024-09-18
+DP0225,Mumbai,Bike,2024-05-25
+DP0226,Hyderabad,EV Scooter,2023-11-19
+DP0227,Hyderabad,Bike,2024-10-23
+DP0228,Pune,EV Scooter,2024-08-03
+DP0229,Pune,Bike,2024-10-10
+DP0230,Mumbai,Scooter,2023-11-18
+DP0231,Pune,Bike,2023-08-19
+DP0232,Hyderabad,Scooter,2024-07-28
+DP0233,Pune,Bike,2024-06-26
+DP0234,Hyderabad,Scooter,2024-09-19
+DP0235,Hyderabad,EV Scooter,2024-11-04
+DP0236,Bengaluru,Bike,2024-06-07
+DP0237,Bengaluru,Bike,2023-07-16
+DP0238,Hyderabad,EV Scooter,2024-01-09
+DP0239,Mumbai,Scooter,2024-01-26
+DP0240,Hyderabad,Bike,2024-07-20

@@ -1,0 +1,49 @@
+kitchen_speed,payment_method,cancel_reason,cancelled_orders,pct_of_all_cancellations
+slow,UPI,Restaurant delay,595,12.9
+slow,UPI,Customer cancelled,426,9.2
+normal,UPI,Customer cancelled,363,7.8
+normal,UPI,Restaurant delay,204,4.4
+normal,Cash on Delivery,Customer cancelled,189,4.1
+slow,Cash on Delivery,Restaurant delay,174,3.8
+fast,UPI,Customer cancelled,173,3.7
+slow,Card,Restaurant delay,162,3.5
+slow,Cash on Delivery,Customer cancelled,149,3.2
+slow,Card,Customer cancelled,142,3.1
+slow,UPI,No partner available,140,3.0
+slow,UPI,Item out of stock,135,2.9
+normal,UPI,No partner available,128,2.8
+normal,Card,Customer cancelled,105,2.3
+normal,UPI,Item out of stock,101,2.2
+slow,Wallet,Restaurant delay,98,2.1
+normal,Cash on Delivery,Restaurant delay,98,2.1
+fast,Cash on Delivery,Customer cancelled,85,1.8
+fast,UPI,Restaurant delay,83,1.8
+slow,Wallet,Customer cancelled,83,1.8
+fast,UPI,No partner available,69,1.5
+normal,Cash on Delivery,No partner available,69,1.5
+normal,Wallet,Customer cancelled,62,1.3
+slow,Cash on Delivery,No partner available,61,1.3
+normal,Card,Restaurant delay,57,1.2
+fast,UPI,Item out of stock,53,1.1
+fast,Cash on Delivery,Restaurant delay,51,1.1
+normal,Cash on Delivery,Item out of stock,50,1.1
+slow,Card,No partner available,46,1.0
+fast,Card,Customer cancelled,45,1.0
+slow,Card,Item out of stock,45,1.0
+slow,Cash on Delivery,Item out of stock,37,0.8
+fast,Cash on Delivery,No partner available,32,0.7
+normal,Card,No partner available,32,0.7
+normal,Card,Item out of stock,31,0.7
+slow,Wallet,Item out of stock,29,0.6
+normal,Wallet,Restaurant delay,29,0.6
+fast,Cash on Delivery,Item out of stock,27,0.6
+slow,Wallet,No partner available,25,0.5
+fast,Card,Restaurant delay,24,0.5
+normal,Wallet,No partner available,20,0.4
+fast,Wallet,Customer cancelled,20,0.4
+fast,Card,No partner available,20,0.4
+fast,Wallet,Restaurant delay,19,0.4
+fast,Card,Item out of stock,14,0.3
+normal,Wallet,Item out of stock,11,0.2
+fast,Wallet,No partner available,11,0.2
+fast,Wallet,Item out of stock,4,0.1
