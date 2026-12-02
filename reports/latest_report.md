@@ -1,17 +1,17 @@
-# Daily operations report: Monday, 30 November 2026
+# Daily operations report: Tuesday, 01 December 2026
 
-_Generated automatically by the pipeline at 2026-12-01 17:47 UTC._
+_Generated automatically by the pipeline at 2026-12-02 23:02 UTC._
 
 ## KPIs vs the previous 7-day average
 
 | Metric | Yesterday | 7-day avg | Change |
 |---|---:|---:|---|
-| Orders | 159 | 201 | ▼ 20.8% ⚠️ |
-| GMV (₹) | 99,032 | 132,434 | ▼ 25.2% ⚠️ |
-| Avg order value (₹) | 639 | 688 | ▼ 7.2% ⚠️ |
-| Cancel rate | 2.5% | 4.1% | ▼ 38.3% ✅ |
-| Late (> 40 min) | 27.7% | 32.1% | ▼ 13.7% ✅ |
-| Avg rating | 4.15 | 4.22 | ▼ 1.7% ⚠️ |
+| Orders | 163 | 196 | ▼ 17.0% ⚠️ |
+| GMV (₹) | 104,726 | 129,238 | ▼ 19.0% ⚠️ |
+| Avg order value (₹) | 671 | 685 | ▼ 2.1% ⚠️ |
+| Cancel rate | 4.3% | 4.1% | ▲ 5.6% ⚠️ |
+| Late (> 40 min) | 34.0% | 31.3% | ▲ 8.6% ⚠️ |
+| Avg rating | 4.06 | 4.21 | ▼ 3.6% ⚠️ |
 
 ![Trend](latest_trend.png)
 
@@ -19,20 +19,20 @@ _Generated automatically by the pipeline at 2026-12-01 17:47 UTC._
 
 | City | Restaurant | Orders | Cancel rate | Avg rating |
 |---|---|---:|---:|---:|
-| Bengaluru | Biryani Hub | 235 | 11.1% | 3.7 |
-| Bengaluru | Green Corner | 262 | 10.3% | 3.77 |
-| Hyderabad | Biryani Cafe | 168 | 10.1% | 3.64 |
-| Mumbai | Spice Hub | 223 | 9.9% | 3.8 |
-| Mumbai | Biryani Dhaba | 197 | 9.6% | 3.92 |
+| Bengaluru | Biryani Hub | 238 | 10.9% | 3.7 |
+| Bengaluru | Green Corner | 264 | 10.2% | 3.77 |
+| Hyderabad | Biryani Cafe | 169 | 10.1% | 3.66 |
+| Mumbai | Spice Hub | 225 | 9.8% | 3.8 |
+| Pune | Dosa Corner | 144 | 9.7% | 3.53 |
 
 ## Data quality
 
-117,588 raw rows checked, **634 quarantined** (0.54%).
+117,752 raw rows checked, **635 quarantined** (0.54%).
 
 | Rule | Rows caught |
 |---|---:|
 | `duplicate_order_id` | 135 |
-| `missing_restaurant` | 149 |
+| `missing_restaurant` | 150 |
 | `non_positive_order_value` | 134 |
 | `rating_out_of_range` | 74 |
 | `distance_out_of_range` | 142 |
