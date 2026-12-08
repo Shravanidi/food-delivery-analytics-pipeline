@@ -26,7 +26,7 @@ slow,Cash on Delivery,No partner available,61,1.3
 normal,Card,Restaurant delay,58,1.2
 fast,Cash on Delivery,Restaurant delay,54,1.2
 fast,UPI,Item out of stock,53,1.1
-normal,Cash on Delivery,Item out of stock,50,1.1
+normal,Cash on Delivery,Item out of stock,52,1.1
 slow,Card,No partner available,48,1.0
 fast,Card,Customer cancelled,46,1.0
 slow,Card,Item out of stock,45,1.0
