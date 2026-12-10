@@ -1,10 +1,10 @@
 weather,time_band,distance_band,delivered_orders,avg_delivery_min,late_pct,avg_rating
-Dry,Off-peak,0-3 km,26082,29.4,6.7,4.45
-Dry,Off-peak,3-6 km,19691,37.1,30.7,4.27
-Dry,Off-peak,6+ km,7509,48.5,81.5,3.57
-Dry,Peak hour,0-3 km,23143,33.4,16.8,4.39
-Dry,Peak hour,3-6 km,17260,41.0,50.6,4.08
-Dry,Peak hour,6+ km,6668,52.5,93.1,3.32
+Dry,Off-peak,0-3 km,26130,29.4,6.8,4.45
+Dry,Off-peak,3-6 km,19731,37.1,30.8,4.27
+Dry,Off-peak,6+ km,7524,48.5,81.5,3.57
+Dry,Peak hour,0-3 km,23178,33.4,16.8,4.39
+Dry,Peak hour,3-6 km,17295,41.0,50.6,4.08
+Dry,Peak hour,6+ km,6680,52.5,93.1,3.32
 Raining,Off-peak,0-3 km,3407,38.4,35.8,4.24
 Raining,Off-peak,3-6 km,2625,46.1,76.4,3.72
 Raining,Off-peak,6+ km,1045,57.5,98.9,3.08
