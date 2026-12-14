@@ -1,16 +1,16 @@
 kitchen_speed,payment_method,cancel_reason,cancelled_orders,pct_of_all_cancellations
 slow,UPI,Restaurant delay,607,12.9
 slow,UPI,Customer cancelled,433,9.2
-normal,UPI,Customer cancelled,369,7.8
-normal,UPI,Restaurant delay,208,4.4
+normal,UPI,Customer cancelled,371,7.9
+normal,UPI,Restaurant delay,209,4.4
 normal,Cash on Delivery,Customer cancelled,195,4.1
 slow,Cash on Delivery,Restaurant delay,176,3.7
 fast,UPI,Customer cancelled,176,3.7
-slow,Card,Restaurant delay,164,3.5
-slow,Cash on Delivery,Customer cancelled,151,3.2
-slow,UPI,No partner available,144,3.1
+slow,Card,Restaurant delay,165,3.5
+slow,Cash on Delivery,Customer cancelled,152,3.2
+slow,UPI,No partner available,144,3.0
 slow,Card,Customer cancelled,143,3.0
-slow,UPI,Item out of stock,138,2.9
+slow,UPI,Item out of stock,139,2.9
 normal,UPI,No partner available,132,2.8
 normal,Card,Customer cancelled,106,2.2
 normal,UPI,Item out of stock,103,2.2
@@ -27,7 +27,7 @@ normal,Card,Restaurant delay,58,1.2
 fast,Cash on Delivery,Restaurant delay,54,1.1
 fast,UPI,Item out of stock,53,1.1
 normal,Cash on Delivery,Item out of stock,52,1.1
-slow,Card,No partner available,48,1.0
+slow,Card,No partner available,49,1.0
 fast,Card,Customer cancelled,46,1.0
 slow,Card,Item out of stock,46,1.0
 slow,Cash on Delivery,Item out of stock,37,0.8
