@@ -9,7 +9,7 @@ order_hour,day_type,avg_orders_per_day,avg_delivery_min
 11,Weekday,8.0,35.9
 12,Weekday,13.7,39.7
 13,Weekday,13.7,40.0
-14,Weekday,9.6,36.1
+14,Weekday,9.6,36.0
 15,Weekday,5.3,35.7
 16,Weekday,5.4,36.3
 17,Weekday,6.8,35.7
