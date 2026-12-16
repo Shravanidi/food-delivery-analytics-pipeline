@@ -1,101 +1,101 @@
 city,restaurant_id,restaurant_name,cuisine,kitchen_speed,orders,gmv_inr,avg_prep_min,cancel_rate_pct,avg_rating,gmv_rank_in_city,health
-Bengaluru,R056,Chaat Dhaba,Burgers,fast,217,261827.0,12.0,1.8,4.38,1,Star
-Bengaluru,R054,Green Corner,Burgers,slow,267,226385.0,26.0,9.7,3.74,2,Needs review
-Bengaluru,R060,Chaat Corner,Chinese,slow,239,221617.0,26.2,5.9,3.91,3,OK
-Bengaluru,R069,Desi Point,Biryani,normal,242,211120.0,17.1,1.2,4.13,4,OK
-Bengaluru,R055,Urban Dhaba,South Indian,fast,227,206766.0,12.2,1.3,4.47,5,Star
-Bengaluru,R058,Sweet Kitchen,Chinese,normal,220,204261.0,16.9,2.3,4.35,6,Star
-Bengaluru,R053,Wok Corner,South Indian,normal,221,200242.0,17.0,1.8,4.19,7,OK
-Bengaluru,R052,Green Junction,South Indian,normal,218,172372.0,17.0,1.4,4.33,8,Star
-Bengaluru,R051,Chaat Cafe,Biryani,normal,234,170856.0,17.3,3.8,4.36,9,Star
-Bengaluru,R074,Curry Bowl,South Indian,slow,234,169737.0,25.9,7.7,3.92,10,Needs review
-Bengaluru,R075,Green Bowl,Burgers,normal,231,162492.0,17.0,3.0,4.23,11,OK
-Bengaluru,R065,Slice Hub,Street Food,fast,235,160764.0,12.4,1.7,4.41,12,Star
-Bengaluru,R066,Curry Kitchen,Chinese,normal,206,145250.0,16.9,1.5,4.34,13,Star
-Bengaluru,R072,Sweet Point,Biryani,normal,232,135474.0,16.7,2.2,4.34,14,Star
-Bengaluru,R071,Tandoor Express,Healthy,normal,200,132056.0,17.4,3.5,4.33,15,Star
-Bengaluru,R063,Biryani Corner,Desserts,normal,230,125611.0,16.7,2.6,4.26,16,OK
-Bengaluru,R067,Udupi Corner,South Indian,normal,219,117718.0,17.1,2.3,4.29,17,OK
-Bengaluru,R073,Punjabi Cafe,Burgers,normal,242,115680.0,16.7,2.1,4.3,18,Star
+Bengaluru,R056,Chaat Dhaba,Burgers,fast,218,262347.0,12.0,1.8,4.39,1,Star
+Bengaluru,R054,Green Corner,Burgers,slow,264,224068.0,26.0,9.5,3.76,2,Needs review
+Bengaluru,R060,Chaat Corner,Chinese,slow,238,220433.0,26.2,5.9,3.9,3,OK
+Bengaluru,R069,Desi Point,Biryani,normal,242,211178.0,17.1,1.2,4.13,4,OK
+Bengaluru,R058,Sweet Kitchen,Chinese,normal,222,209227.0,17.0,1.4,4.35,5,Star
+Bengaluru,R055,Urban Dhaba,South Indian,fast,229,208229.0,12.2,1.3,4.47,6,Star
+Bengaluru,R053,Wok Corner,South Indian,normal,219,198313.0,17.1,1.8,4.2,7,OK
+Bengaluru,R052,Green Junction,South Indian,normal,217,170747.0,17.0,1.4,4.32,8,Star
+Bengaluru,R051,Chaat Cafe,Biryani,normal,232,170043.0,17.3,3.9,4.36,9,Star
+Bengaluru,R074,Curry Bowl,South Indian,slow,233,169737.0,25.9,7.3,3.92,10,Needs review
+Bengaluru,R075,Green Bowl,Burgers,normal,232,162844.0,17.0,3.0,4.23,11,OK
+Bengaluru,R065,Slice Hub,Street Food,fast,236,160807.0,12.4,1.7,4.4,12,Star
+Bengaluru,R066,Curry Kitchen,Chinese,normal,207,145824.0,16.9,1.4,4.33,13,Star
+Bengaluru,R072,Sweet Point,Biryani,normal,234,135979.0,16.7,2.1,4.34,14,Star
+Bengaluru,R071,Tandoor Express,Healthy,normal,196,129462.0,17.4,3.6,4.32,15,Star
+Bengaluru,R063,Biryani Corner,Desserts,normal,228,125091.0,16.7,2.6,4.27,16,OK
+Bengaluru,R067,Udupi Corner,South Indian,normal,220,117850.0,17.1,2.3,4.3,17,Star
+Bengaluru,R073,Punjabi Cafe,Burgers,normal,244,116491.0,16.7,2.0,4.31,18,Star
 Bengaluru,R070,Bun Express,Burgers,fast,210,111338.0,12.2,1.9,4.35,19,Star
-Bengaluru,R061,Chaat Cafe,Desserts,slow,219,96623.0,26.4,8.2,3.85,20,Needs review
-Bengaluru,R062,Desi Corner,North Indian,slow,235,92452.0,26.0,6.8,3.79,21,Needs review
-Bengaluru,R064,Wok Bowl,South Indian,normal,216,86624.0,17.0,2.8,4.27,22,OK
-Bengaluru,R068,Coastal Cafe,Biryani,normal,213,84121.0,17.2,0.9,4.22,23,OK
-Bengaluru,R059,Spice Dhaba,North Indian,slow,230,80780.0,25.6,8.3,3.95,24,Needs review
-Bengaluru,R057,Biryani Hub,North Indian,slow,227,79799.0,25.2,11.5,3.76,25,Needs review
-Hyderabad,R076,Desi Express,Biryani,fast,174,158452.0,12.1,3.4,4.37,1,Star
-Hyderabad,R077,Urban Hub,Biryani,fast,147,139710.0,12.1,1.4,4.46,2,Star
-Hyderabad,R088,Wok House,South Indian,fast,168,131595.0,12.4,1.2,4.41,3,Star
-Hyderabad,R086,Slice Bowl,Biryani,slow,148,123484.0,25.6,6.1,3.86,4,OK
-Hyderabad,R090,Chaat Dhaba,South Indian,normal,160,119959.0,16.6,0.6,4.16,5,OK
-Hyderabad,R095,Dosa Express,Burgers,normal,144,119327.0,16.6,1.4,4.29,6,OK
-Hyderabad,R085,Udupi Express,Chinese,normal,149,111418.0,17.3,1.3,4.17,7,OK
-Hyderabad,R078,Coastal Bowl,Pizza,normal,138,102721.0,17.2,3.6,4.12,8,OK
-Hyderabad,R091,Biryani Cafe,Street Food,slow,173,99928.0,26.2,9.2,3.67,9,Needs review
-Hyderabad,R083,Slice Bowl,Biryani,fast,152,97343.0,11.7,0.7,4.29,10,OK
-Hyderabad,R093,Bun Dhaba,South Indian,slow,157,96557.0,26.1,5.7,3.6,11,Needs review
-Hyderabad,R081,Sweet Junction,North Indian,fast,139,93996.0,12.2,2.2,4.39,12,Star
-Hyderabad,R100,Spice Express,Biryani,fast,133,86074.0,11.8,0.0,4.3,13,Star
-Hyderabad,R084,Slice Junction,Pizza,normal,127,82206.0,16.6,0.8,4.4,14,Star
-Hyderabad,R079,Slice House,Healthy,normal,155,78489.0,17.0,1.9,4.25,15,OK
-Hyderabad,R092,Chaat Hub,Chinese,normal,154,71818.0,16.8,4.5,4.2,16,OK
-Hyderabad,R089,Tandoor Corner,Biryani,slow,145,71707.0,25.8,9.0,3.86,17,Needs review
-Hyderabad,R098,Desi Corner,North Indian,fast,153,70452.0,11.9,1.3,4.43,18,Star
-Hyderabad,R082,Desi Corner,Healthy,normal,145,68526.0,17.0,1.4,4.23,19,OK
+Bengaluru,R061,Chaat Cafe,Desserts,slow,220,97288.0,26.4,8.2,3.86,20,Needs review
+Bengaluru,R062,Desi Corner,North Indian,slow,233,91148.0,26.1,6.9,3.79,21,Needs review
+Bengaluru,R064,Wok Bowl,South Indian,normal,215,86873.0,17.0,2.8,4.27,22,OK
+Bengaluru,R068,Coastal Cafe,Biryani,normal,211,83335.0,17.2,0.9,4.21,23,OK
+Bengaluru,R059,Spice Dhaba,North Indian,slow,229,80286.0,25.5,8.7,3.95,24,Needs review
+Bengaluru,R057,Biryani Hub,North Indian,slow,224,78791.0,25.2,11.6,3.76,25,Needs review
+Hyderabad,R076,Desi Express,Biryani,fast,174,159280.0,12.1,3.4,4.35,1,Star
+Hyderabad,R077,Urban Hub,Biryani,fast,148,141758.0,12.1,1.4,4.46,2,Star
+Hyderabad,R088,Wok House,South Indian,fast,170,134137.0,12.4,1.2,4.42,3,Star
+Hyderabad,R086,Slice Bowl,Biryani,slow,147,122573.0,25.7,6.1,3.86,4,OK
+Hyderabad,R090,Chaat Dhaba,South Indian,normal,160,119695.0,16.6,0.6,4.17,5,OK
+Hyderabad,R095,Dosa Express,Burgers,normal,143,118900.0,16.5,1.4,4.3,6,Star
+Hyderabad,R085,Udupi Express,Chinese,normal,148,110345.0,17.4,1.4,4.16,7,OK
+Hyderabad,R078,Coastal Bowl,Pizza,normal,136,100966.0,17.1,3.7,4.12,8,OK
+Hyderabad,R091,Biryani Cafe,Street Food,slow,173,99875.0,26.2,9.2,3.67,9,Needs review
+Hyderabad,R083,Slice Bowl,Biryani,fast,151,96655.0,11.8,0.0,4.29,10,OK
+Hyderabad,R093,Bun Dhaba,South Indian,slow,156,96580.0,26.1,5.8,3.59,11,Needs review
+Hyderabad,R081,Sweet Junction,North Indian,fast,140,94963.0,12.3,2.1,4.4,12,Star
+Hyderabad,R100,Spice Express,Biryani,fast,136,87667.0,11.6,0.0,4.31,13,Star
+Hyderabad,R084,Slice Junction,Pizza,normal,131,84464.0,16.7,0.8,4.41,14,Star
+Hyderabad,R079,Slice House,Healthy,normal,154,78426.0,17.0,1.9,4.24,15,OK
+Hyderabad,R089,Tandoor Corner,Biryani,slow,146,73396.0,25.7,8.9,3.85,16,Needs review
+Hyderabad,R092,Chaat Hub,Chinese,normal,154,71818.0,16.8,4.5,4.2,17,OK
+Hyderabad,R098,Desi Corner,North Indian,fast,154,71118.0,11.9,1.3,4.42,18,Star
+Hyderabad,R082,Desi Corner,Healthy,normal,143,67931.0,17.0,1.4,4.25,19,OK
 Hyderabad,R094,Dosa Dhaba,Desserts,normal,141,66992.0,17.3,3.5,4.31,20,Star
-Hyderabad,R087,Wok House,North Indian,slow,141,65702.0,25.2,7.1,3.71,21,Needs review
-Hyderabad,R096,Curry Cafe,Desserts,fast,163,62122.0,12.1,0.6,4.36,22,Star
-Hyderabad,R080,Tandoor Dhaba,North Indian,fast,164,60442.0,12.6,1.8,4.27,23,OK
-Hyderabad,R097,Biryani House,Biryani,fast,136,59960.0,11.9,2.9,4.26,24,OK
-Hyderabad,R099,Punjabi Junction,Biryani,normal,155,59810.0,17.1,5.2,4.34,25,OK
-Mumbai,R039,Urban House,Biryani,normal,246,278888.0,16.8,1.2,4.3,1,Star
-Mumbai,R028,Spice Hub,Desserts,slow,223,242626.0,26.0,9.9,3.86,2,Needs review
-Mumbai,R027,Wok Point,North Indian,slow,234,240926.0,25.9,6.0,3.79,3,Needs review
-Mumbai,R043,Bun House,Burgers,slow,245,238238.0,26.0,8.2,3.87,4,Needs review
-Mumbai,R026,Curry Dhaba,Biryani,slow,237,215091.0,26.2,8.4,3.73,5,Needs review
-Mumbai,R038,Sweet House,Biryani,fast,233,211419.0,12.1,1.3,4.43,6,Star
-Mumbai,R050,Curry Junction,Chinese,normal,215,201621.0,16.2,6.0,4.36,7,OK
-Mumbai,R044,Slice Express,North Indian,fast,248,190873.0,12.3,2.8,4.36,8,Star
-Mumbai,R037,Biryani Dhaba,Biryani,slow,213,186872.0,25.7,8.9,3.95,9,Needs review
-Mumbai,R029,Green Express,Street Food,normal,229,180228.0,17.0,0.9,4.23,10,OK
-Mumbai,R034,Green Kitchen,Desserts,normal,218,172025.0,17.1,2.8,4.16,11,OK
-Mumbai,R032,Hyderabadi Hub,North Indian,normal,234,165056.0,17.1,2.1,4.33,12,Star
-Mumbai,R033,Royal Bowl,North Indian,fast,229,158976.0,12.0,2.2,4.35,13,Star
-Mumbai,R031,Chaat Express,Biryani,fast,224,152456.0,12.0,2.2,4.4,14,Star
-Mumbai,R030,Royal Cafe,Chinese,normal,232,146751.0,17.3,1.7,4.34,15,Star
-Mumbai,R036,Curry Cafe,North Indian,fast,237,141118.0,11.9,3.8,4.43,16,Star
-Mumbai,R035,Dosa Point,Chinese,normal,245,134141.0,17.2,1.2,4.19,17,OK
-Mumbai,R046,Masala Corner,North Indian,fast,230,131864.0,11.8,3.5,4.41,18,Star
-Mumbai,R042,Biryani Bowl,Chinese,fast,260,119899.0,12.5,1.9,4.36,19,Star
-Mumbai,R041,Punjabi Dhaba,Biryani,normal,238,110318.0,17.6,2.9,4.15,20,OK
-Mumbai,R047,Curry House,Street Food,normal,226,110020.0,17.3,2.2,4.25,21,OK
-Mumbai,R040,Masala Corner,Biryani,slow,222,102039.0,26.0,5.9,3.88,22,OK
-Mumbai,R045,Green Bowl,Desserts,normal,228,87214.0,16.8,2.6,4.23,23,OK
-Mumbai,R049,Hyderabadi Corner,North Indian,normal,227,84972.0,16.5,4.4,4.19,24,OK
-Mumbai,R048,Coastal Hub,Burgers,slow,222,83212.0,26.2,6.3,3.83,25,OK
-Pune,R010,Mumbai House,Chinese,slow,149,157275.0,26.3,6.7,3.68,1,Needs review
-Pune,R009,Desi Bowl,Burgers,slow,147,147034.0,26.2,8.2,3.82,2,Needs review
-Pune,R020,Desi Corner,Chinese,normal,155,121513.0,16.7,2.6,4.3,3,Star
-Pune,R006,Slice Kitchen,Chinese,fast,151,121130.0,11.7,5.3,4.43,4,OK
+Hyderabad,R087,Wok House,North Indian,slow,139,64394.0,25.2,7.2,3.72,21,Needs review
+Hyderabad,R096,Curry Cafe,Desserts,fast,162,61912.0,12.0,0.6,4.38,22,Star
+Hyderabad,R080,Tandoor Dhaba,North Indian,fast,164,60615.0,12.6,1.8,4.28,23,OK
+Hyderabad,R097,Biryani House,Biryani,fast,136,59997.0,11.9,2.9,4.28,24,OK
+Hyderabad,R099,Punjabi Junction,Biryani,normal,154,59502.0,17.1,5.2,4.34,25,OK
+Mumbai,R039,Urban House,Biryani,normal,244,277557.0,16.8,1.2,4.3,1,Star
+Mumbai,R028,Spice Hub,Desserts,slow,223,243151.0,26.0,9.4,3.86,2,Needs review
+Mumbai,R027,Wok Point,North Indian,slow,235,241395.0,25.8,6.0,3.78,3,Needs review
+Mumbai,R043,Bun House,Burgers,slow,244,238355.0,26.0,8.2,3.87,4,Needs review
+Mumbai,R038,Sweet House,Biryani,fast,233,213123.0,12.1,0.9,4.42,5,Star
+Mumbai,R026,Curry Dhaba,Biryani,slow,234,212949.0,26.2,8.1,3.73,6,Needs review
+Mumbai,R050,Curry Junction,Chinese,normal,214,201409.0,16.3,5.6,4.37,7,OK
+Mumbai,R044,Slice Express,North Indian,fast,249,190993.0,12.3,2.8,4.37,8,Star
+Mumbai,R037,Biryani Dhaba,Biryani,slow,213,187688.0,25.7,8.9,3.93,9,Needs review
+Mumbai,R029,Green Express,Street Food,normal,231,181985.0,17.0,0.9,4.23,10,OK
+Mumbai,R034,Green Kitchen,Desserts,normal,219,173111.0,17.1,2.7,4.15,11,OK
+Mumbai,R032,Hyderabadi Hub,North Indian,normal,233,163851.0,17.1,2.1,4.34,12,Star
+Mumbai,R033,Royal Bowl,North Indian,fast,228,158482.0,12.0,2.2,4.35,13,Star
+Mumbai,R031,Chaat Express,Biryani,fast,226,154618.0,12.0,2.2,4.39,14,Star
+Mumbai,R030,Royal Cafe,Chinese,normal,231,146209.0,17.3,1.7,4.34,15,Star
+Mumbai,R036,Curry Cafe,North Indian,fast,237,140913.0,11.9,4.2,4.43,16,OK
+Mumbai,R035,Dosa Point,Chinese,normal,245,134394.0,17.2,1.2,4.19,17,OK
+Mumbai,R046,Masala Corner,North Indian,fast,230,131632.0,11.8,3.5,4.41,18,Star
+Mumbai,R042,Biryani Bowl,Chinese,fast,259,119007.0,12.4,1.9,4.36,19,Star
+Mumbai,R041,Punjabi Dhaba,Biryani,normal,239,111271.0,17.6,2.9,4.15,20,OK
+Mumbai,R047,Curry House,Street Food,normal,226,109531.0,17.3,2.2,4.26,21,OK
+Mumbai,R040,Masala Corner,Biryani,slow,220,101733.0,26.0,5.5,3.89,22,OK
+Mumbai,R045,Green Bowl,Desserts,normal,225,86093.0,16.8,2.7,4.22,23,OK
+Mumbai,R049,Hyderabadi Corner,North Indian,normal,228,85822.0,16.5,4.4,4.2,24,OK
+Mumbai,R048,Coastal Hub,Burgers,slow,224,84360.0,26.2,6.7,3.83,25,OK
+Pune,R010,Mumbai House,Chinese,slow,150,159574.0,26.2,6.7,3.69,1,Needs review
+Pune,R009,Desi Bowl,Burgers,slow,146,145288.0,26.2,8.2,3.83,2,Needs review
+Pune,R020,Desi Corner,Chinese,normal,158,123400.0,16.8,2.5,4.29,3,OK
+Pune,R013,Hyderabadi Point,Burgers,normal,138,122051.0,16.8,4.3,4.33,4,OK
 Pune,R023,Dosa Corner,Biryani,slow,142,120823.0,26.5,12.0,3.55,5,Needs review
-Pune,R013,Hyderabadi Point,Burgers,normal,137,120333.0,16.8,4.4,4.33,6,OK
-Pune,R014,Coastal Cafe,Biryani,slow,160,118554.0,26.2,6.3,3.97,7,OK
-Pune,R008,Mumbai Corner,South Indian,normal,149,115518.0,16.6,0.0,4.25,8,OK
-Pune,R007,Hyderabadi Junction,Burgers,normal,150,112946.0,17.0,2.0,4.23,9,OK
-Pune,R012,Green Junction,Street Food,normal,131,103834.0,17.2,2.3,4.21,10,OK
-Pune,R022,Udupi Junction,Pizza,normal,141,98930.0,16.5,2.8,4.23,11,OK
-Pune,R025,Bun Hub,Burgers,fast,165,89451.0,11.9,3.6,4.38,12,Star
-Pune,R024,Coastal Hub,Chinese,normal,144,86806.0,16.6,2.8,4.31,13,Star
-Pune,R011,Hyderabadi Cafe,Biryani,normal,152,85200.0,17.5,2.6,4.25,14,OK
-Pune,R021,Chaat Hub,Pizza,fast,162,78660.0,12.0,1.2,4.32,15,Star
-Pune,R018,Urban Express,North Indian,normal,163,76666.0,17.3,3.7,4.1,16,OK
-Pune,R017,Desi Hub,North Indian,slow,145,75431.0,26.2,8.3,4.01,17,Needs review
+Pune,R006,Slice Kitchen,Chinese,fast,148,118995.0,11.8,5.4,4.44,6,OK
+Pune,R008,Mumbai Corner,South Indian,normal,151,117369.0,16.7,0.0,4.25,7,OK
+Pune,R014,Coastal Cafe,Biryani,slow,159,117044.0,26.2,6.3,3.96,8,OK
+Pune,R007,Hyderabadi Junction,Burgers,normal,151,113586.0,17.1,2.6,4.23,9,OK
+Pune,R012,Green Junction,Street Food,normal,132,102655.0,17.1,2.3,4.2,10,OK
+Pune,R022,Udupi Junction,Pizza,normal,141,99073.0,16.5,2.8,4.2,11,OK
+Pune,R025,Bun Hub,Burgers,fast,167,90371.0,12.0,3.6,4.4,12,Star
+Pune,R011,Hyderabadi Cafe,Biryani,normal,152,85839.0,17.4,2.6,4.26,13,OK
+Pune,R024,Coastal Hub,Chinese,normal,141,84924.0,16.6,2.8,4.31,14,Star
+Pune,R021,Chaat Hub,Pizza,fast,161,78216.0,12.0,1.2,4.32,15,Star
+Pune,R018,Urban Express,North Indian,normal,165,77658.0,17.3,3.6,4.1,16,OK
+Pune,R017,Desi Hub,North Indian,slow,147,76543.0,26.2,8.2,3.99,17,Needs review
 Pune,R016,Mumbai Bowl,North Indian,normal,148,73764.0,16.9,1.4,4.19,18,OK
-Pune,R002,Dosa Bowl,Chinese,fast,181,70333.0,12.2,2.2,4.37,19,Star
-Pune,R004,Dosa Express,Chinese,normal,173,69652.0,16.8,3.5,4.21,20,OK
-Pune,R019,Curry Junction,Biryani,normal,161,69647.0,16.9,3.1,4.24,21,OK
-Pune,R015,Royal Junction,North Indian,normal,141,66633.0,17.0,1.4,4.26,22,OK
-Pune,R005,Desi Junction,Biryani,slow,159,59671.0,26.1,8.8,3.9,23,Needs review
-Pune,R001,Punjabi Corner,Chinese,normal,144,57870.0,16.4,0.7,4.14,24,OK
-Pune,R003,Royal Kitchen,Burgers,slow,159,55634.0,25.8,6.9,3.78,25,Needs review
+Pune,R002,Dosa Bowl,Chinese,fast,180,69962.0,12.2,2.2,4.35,19,Star
+Pune,R019,Curry Junction,Biryani,normal,160,68578.0,17.0,3.1,4.22,20,OK
+Pune,R004,Dosa Express,Chinese,normal,169,68095.0,16.7,3.6,4.22,21,OK
+Pune,R015,Royal Junction,North Indian,normal,140,66165.0,17.0,1.4,4.26,22,OK
+Pune,R005,Desi Junction,Biryani,slow,159,59477.0,26.1,8.8,3.91,23,Needs review
+Pune,R001,Punjabi Corner,Chinese,normal,147,58761.0,16.4,0.7,4.14,24,OK
+Pune,R003,Royal Kitchen,Burgers,slow,161,56727.0,25.9,6.8,3.78,25,Needs review
