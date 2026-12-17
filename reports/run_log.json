@@ -1,6 +1,6 @@
 {
-  "run_at_utc": "2026-12-16T12:42:22+00:00",
-  "raw_rows": 120156,
+  "run_at_utc": "2026-12-17T07:33:12+00:00",
+  "raw_rows": 120343,
   "quarantined_rows": 647,
   "rule_counts": {
     "duplicate_order_id": 136,
