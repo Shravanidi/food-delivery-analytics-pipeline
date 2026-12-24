@@ -6,16 +6,16 @@ normal,UPI,Restaurant delay,209,4.4
 normal,Cash on Delivery,Customer cancelled,199,4.2
 slow,Cash on Delivery,Restaurant delay,182,3.8
 fast,UPI,Customer cancelled,177,3.7
-slow,Card,Restaurant delay,169,3.5
+slow,Card,Restaurant delay,170,3.6
 slow,Cash on Delivery,Customer cancelled,156,3.3
-slow,Card,Customer cancelled,145,3.0
+slow,Card,Customer cancelled,146,3.1
 slow,UPI,No partner available,144,3.0
-slow,UPI,Item out of stock,139,2.9
+slow,UPI,Item out of stock,140,2.9
 normal,UPI,No partner available,134,2.8
 normal,Card,Customer cancelled,110,2.3
 slow,Wallet,Restaurant delay,103,2.2
+normal,Cash on Delivery,Restaurant delay,103,2.2
 normal,UPI,Item out of stock,103,2.2
-normal,Cash on Delivery,Restaurant delay,101,2.1
 slow,Wallet,Customer cancelled,87,1.8
 fast,Cash on Delivery,Customer cancelled,86,1.8
 fast,UPI,Restaurant delay,85,1.8

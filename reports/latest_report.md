@@ -1,17 +1,17 @@
-# Daily operations report: Tuesday, 22 December 2026
+# Daily operations report: Wednesday, 23 December 2026
 
-_Generated automatically by the pipeline at 2026-12-23 07:36 UTC._
+_Generated automatically by the pipeline at 2026-12-24 07:40 UTC._
 
 ## KPIs vs the previous 7-day average
 
 | Metric | Yesterday | 7-day avg | Change |
 |---|---:|---:|---|
-| Orders | 204 | 191 | ▲ 6.6% ✅ |
-| GMV (₹) | 138,970 | 124,540 | ▲ 11.6% ✅ |
-| Avg order value (₹) | 728 | 671 | ▲ 8.5% ✅ |
-| Cancel rate | 6.4% | 3.0% | ▲ 109.0% ⚠️ |
-| Late (> 40 min) | 29.8% | 32.7% | ▼ 8.7% ✅ |
-| Avg rating | 4.28 | 4.22 | ▲ 1.5% ✅ |
+| Orders | 199 | 200 | ▼ 0.5% ⚠️ |
+| GMV (₹) | 126,370 | 130,837 | ▼ 3.4% ⚠️ |
+| Avg order value (₹) | 651 | 677 | ▼ 3.9% ⚠️ |
+| Cancel rate | 2.5% | 3.6% | ▼ 29.5% ✅ |
+| Late (> 40 min) | 28.9% | 32.3% | ▼ 10.5% ✅ |
+| Avg rating | 4.24 | 4.23 | ▲ 0.3% ✅ |
 
 ![Trend](latest_trend.png)
 
@@ -19,19 +19,19 @@ _Generated automatically by the pipeline at 2026-12-23 07:36 UTC._
 
 | City | Restaurant | Orders | Cancel rate | Avg rating |
 |---|---|---:|---:|---:|
-| Pune | Dosa Corner | 144 | 11.8% | 3.63 |
-| Bengaluru | Biryani Hub | 219 | 10.5% | 3.76 |
-| Pune | Desi Junction | 156 | 9.6% | 3.91 |
-| Bengaluru | Spice Dhaba | 213 | 9.4% | 3.93 |
-| Hyderabad | Biryani Cafe | 170 | 9.4% | 3.71 |
+| Pune | Dosa Corner | 141 | 12.1% | 3.62 |
+| Bengaluru | Biryani Hub | 220 | 10.5% | 3.78 |
+| Pune | Desi Junction | 155 | 9.7% | 3.88 |
+| Bengaluru | Spice Dhaba | 210 | 9.5% | 3.94 |
+| Hyderabad | Tandoor Corner | 140 | 9.3% | 3.85 |
 
 ## Data quality
 
-121,561 raw rows checked, **652 quarantined** (0.54%).
+121,761 raw rows checked, **653 quarantined** (0.54%).
 
 | Rule | Rows caught |
 |---|---:|
-| `duplicate_order_id` | 137 |
+| `duplicate_order_id` | 138 |
 | `missing_restaurant` | 154 |
 | `non_positive_order_value` | 137 |
 | `rating_out_of_range` | 77 |
