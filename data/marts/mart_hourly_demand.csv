@@ -3,7 +3,7 @@ order_hour,day_type,avg_orders_per_day,avg_delivery_min
 1,Weekday,1.9,36.3
 6,Weekday,1.9,36.4
 7,Weekday,3.0,36.3
-8,Weekday,4.1,36.2
+8,Weekday,4.2,36.2
 9,Weekday,4.2,35.8
 10,Weekday,5.3,36.0
 11,Weekday,8.0,35.9
@@ -14,7 +14,7 @@ order_hour,day_type,avg_orders_per_day,avg_delivery_min
 16,Weekday,5.4,36.3
 17,Weekday,6.8,35.7
 18,Weekday,9.4,36.0
-19,Weekday,13.3,40.0
+19,Weekday,13.4,40.0
 20,Weekday,16.3,40.0
 21,Weekday,14.6,40.1
 22,Weekday,9.5,36.0
