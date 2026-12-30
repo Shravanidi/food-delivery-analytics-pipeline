@@ -1,20 +1,20 @@
 kitchen_speed,payment_method,cancel_reason,cancelled_orders,pct_of_all_cancellations
-slow,UPI,Restaurant delay,613,12.7
+slow,UPI,Restaurant delay,614,12.7
 slow,UPI,Customer cancelled,441,9.1
-normal,UPI,Customer cancelled,379,7.9
+normal,UPI,Customer cancelled,380,7.9
 normal,UPI,Restaurant delay,209,4.3
-normal,Cash on Delivery,Customer cancelled,201,4.2
+normal,Cash on Delivery,Customer cancelled,203,4.2
 slow,Cash on Delivery,Restaurant delay,185,3.8
 fast,UPI,Customer cancelled,180,3.7
-slow,Card,Restaurant delay,170,3.5
-slow,Cash on Delivery,Customer cancelled,157,3.3
+slow,Card,Restaurant delay,171,3.5
+slow,Cash on Delivery,Customer cancelled,157,3.2
 slow,Card,Customer cancelled,146,3.0
 slow,UPI,No partner available,144,3.0
 slow,UPI,Item out of stock,141,2.9
 normal,UPI,No partner available,134,2.8
 normal,Card,Customer cancelled,111,2.3
 normal,Cash on Delivery,Restaurant delay,107,2.2
-normal,UPI,Item out of stock,104,2.2
+normal,UPI,Item out of stock,105,2.2
 slow,Wallet,Restaurant delay,104,2.2
 slow,Wallet,Customer cancelled,87,1.8
 fast,Cash on Delivery,Customer cancelled,87,1.8
@@ -45,5 +45,5 @@ normal,Wallet,No partner available,21,0.4
 fast,Wallet,Restaurant delay,19,0.4
 fast,Card,Item out of stock,14,0.3
 normal,Wallet,Item out of stock,12,0.2
-fast,Wallet,No partner available,11,0.2
+fast,Wallet,No partner available,12,0.2
 fast,Wallet,Item out of stock,4,0.1
