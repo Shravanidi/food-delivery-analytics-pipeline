@@ -1,11 +1,11 @@
 {
-  "run_at_utc": "2027-01-01T08:43:05+00:00",
-  "raw_rows": 123274,
-  "quarantined_rows": 661,
+  "run_at_utc": "2027-01-02T08:04:13+00:00",
+  "raw_rows": 123397,
+  "quarantined_rows": 662,
   "rule_counts": {
     "duplicate_order_id": 139,
     "missing_restaurant": 158,
-    "non_positive_order_value": 138,
+    "non_positive_order_value": 139,
     "rating_out_of_range": 78,
     "distance_out_of_range": 148,
     "delivered_without_partner": 0
